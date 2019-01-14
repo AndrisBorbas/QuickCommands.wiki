@@ -42,10 +42,6 @@ stat Engine
 stat Game
 stat Memory
 
-slomo 1
-slomo .1
-ShowCollision
-ToggleDebugCamera
 p.NetShowCorrections 1
 p.NetShowCorrections 0
 
