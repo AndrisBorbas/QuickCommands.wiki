@@ -55,4 +55,4 @@ r.Streaming.Poolsize 4000
 r.Streaming.Poolsize 2000
 r.Streaming.Poolsize 1000
 ```
-8. You have to close and reopen the QuickCommands window to make it refresh from your file.
+8. Click the refresh button on the top of the window.
