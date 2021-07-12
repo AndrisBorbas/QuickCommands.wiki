@@ -29,9 +29,9 @@ ProjectName
 ***
 <a name="6"></a>
 
-6. Configure the location of the file you want to use in editor preferences.
+6. (Optional since 4.27) Configure the location of the file you want to use in editor preferences.
 ![example settings](https://github.com/AndrisBorbas/QuickCommands/blob/master/Resources/examplesettings.PNG?raw=true)
-7. Create the file at the location you specified with the name you specified.
+7. (Optional since 4.27) Create the file at the location you specified with the name you specified.
 Here is an example file content:
 ```
 HighResShot 1
