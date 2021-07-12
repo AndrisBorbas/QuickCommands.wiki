@@ -34,25 +34,30 @@ ProjectName
 7. Create the file at the location you specified with the name you specified.
 Here is an example file content:
 ```
+HighResShot 1
 HighResShot 4
 
-stat fps
-stat unit
+stat FPS
+stat Unit
+stat Graph
+stat Raw
 stat Engine
 stat Game
 stat Memory
+EnableAllScreenMessages
+DisableAllScreenMessages
 
 p.NetShowCorrections 1
 p.NetShowCorrections 0
 
+t.maxfps 30
 t.maxfps 60
+t.maxfps 120
 t.maxfps 300
 r.shadow.maxresolution 4096
 r.shadow.maxresolution 1024
-r.Streaming.PoolSize 8000
-r.Streaming.Poolsize 6000
-r.Streaming.Poolsize 4000
-r.Streaming.Poolsize 2000
 r.Streaming.Poolsize 1000
+r.Streaming.Poolsize 4000
+r.Streaming.PoolSize 8000
 ```
 8. Click the refresh button on the top of the window.
