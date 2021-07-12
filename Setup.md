@@ -39,7 +39,7 @@ HighResShot 4
 
 stat FPS
 stat Unit
-stat Graph
+stat UnitGraph
 stat Raw
 stat Engine
 stat Game
